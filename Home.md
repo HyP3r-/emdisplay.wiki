@@ -5,4 +5,4 @@ For further instructions see [[Installation]].
 
 # Structure of the software
 
-You can find out more details about the structure of the software here.
+You can find out more details about the [[structure of the software]] here.
