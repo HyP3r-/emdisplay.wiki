@@ -1,5 +1,7 @@
 This project was developed for Ubuntu and Debian systems. But it can also run on other distributions.
 
+# Automatic installation or update
+
 Basically it is sufficient to run the install.sh script. This script should install all necessary programs and the project:
 
 ```
