@@ -2,7 +2,7 @@ This page describes the structure of the system. Basically this project is based
 
 # Background Service
 
-The background service monitors at regular intervals whether a new fax has been received in the /var/spool/hylafax/recvq folder. If a new fax exists, it is read from the folder and stored in the database. The background service uses the Django ORM of the web interface.
+The background service monitors at regular intervals whether a new fax has been received in the `/var/spool/hylafax/recvq` folder. If a new fax exists, it is read from the folder and stored in the database. The background service uses the Django ORM of the web interface.
 
 In the next step the fax is read using tesseract or cuneiform (OCR). The relevant information (street, house number, city, vehicles used) is extracted using a set of regular expressions (template). The information obtained is also stored in the database.
 
