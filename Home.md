@@ -2,3 +2,7 @@ The emdisplay project can be used by fire brigades to receive incoming alarm fax
 
 # Installation
 For further instructions see [[Installation]].
+
+# Structure of the software
+
+You can find out more details about the structure of the software here.
